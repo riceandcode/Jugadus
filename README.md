@@ -1,4 +1,4 @@
-# ♻️ AI-Based Waste Classification System
+# EcoSort — Earlier Implementation
 
 ### Environmental Studies — CA1 Project
 
@@ -31,8 +31,8 @@ This project addresses that gap by using a machine learning image classification
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/riceandcode/Jugadus.git
+cd Jugadus
 ```
 
 ### 2. Create and activate a virtual environment
@@ -83,3 +83,7 @@ Make sure the following files are present in the project root alongside `app.py`
 ---
 
 *This project was developed as part of the Environmental Studies coursework, demonstrating the application of AI/ML techniques to real-world environmental sustainability challenges.*
+
+## Related project
+
+See [EcoSort AI](https://github.com/riceandcode/CHE_CA) for the related, more extensive application implementation. Both repositories are retained for comparison.
